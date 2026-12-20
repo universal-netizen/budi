@@ -325,6 +325,38 @@ h1{display:block;width:100%;max-width:1050px;margin-inline:auto;text-align:cente
  .hero h1{max-width:100%;font-size:clamp(38px,11vw,58px);line-height:1.04}
 }
 
+
+/* Rapikan angka, langkah, ilustrasi, dan hierarki judul */
+.stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:0 18px}
+.stats .stat{min-width:0}
+.stats .stat b{font-size:clamp(27px,3.7vw,54px);white-space:nowrap;overflow:visible;overflow-wrap:normal}
+.stats .stat span{font-size:14px;line-height:1.4}
+.hero .hvis .m1{width:min(180px,34vw)}
+.hero .hvis .m2{width:min(90px,17vw)}
+.card{flex-basis:min(64vw,416px);height:68vh;max-height:540px}
+.card .art img{max-width:47%}
+.card .art svg{width:47%!important}
+.vsteps{width:min(100%,760px);margin-inline:auto;text-align:center}
+.vsteps h4{margin-inline:auto;text-align:center;color:#49352c}
+.vsteps ol{width:fit-content;max-width:100%;margin:10px auto 0;padding-left:1.6em;list-style-position:outside;text-align:left;color:#49352c}
+.statement p span{opacity:1}
+section.blk h2,section.blk h3{margin-left:auto;margin-right:auto;text-align:center}
+.sub,.note{color:#5e493d}
+.ticks{color:#49352c}
+.simbox p{color:#5e493d}
+@media(max-width:900px){
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .card{flex-basis:min(78vw,416px)}
+}
+@media(max-width:560px){
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+ .stats .stat{padding:20px 4px}
+ .stats .stat b{font-size:clamp(26px,7vw,40px)}
+ .stats .stat span{font-size:12px}
+ .hero .hvis .m1{width:min(180px,48vw)}
+ .hero .hvis .m2{width:min(90px,24vw)}
+ .card{flex-basis:84vw;height:68vh}
+}
 </style>
 </head>
 <body>
@@ -360,7 +392,7 @@ h1{display:block;width:100%;max-width:1050px;margin-inline:auto;text-align:cente
 <div class="marquee"><div id="mq"></div></div>
 
 <section class="statement" id="st">
- <p id="stp">Pengeluaran rutin yang selama ini hangus, kini ditata jadi sistem. Satu platform untuk jaringan distributor, produk legal ber-cukai, repeat order, dan komisi yang transparan.</p>
+ <p id="stp">Pengeluaran rutin kini bisa menjadi income lewat sistem yang tertata: jaringan distributor, produk legal ber-cukai, repeat order, dan komisi yang transparan.</p>
 </section>
 
 <section class="hs" id="hs">
