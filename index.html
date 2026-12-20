@@ -254,6 +254,54 @@ footer b{color:#ffd98e}
 .tag.t2{background:#f3c461;color:#503720}
 @media(max-width:900px){.card{color:#3b2a22}}
 
+
+/* Perataan konsisten di tengah halaman */
+.hero .hgrid{grid-template-columns:1fr;justify-items:center;text-align:center;max-width:1120px;margin-inline:auto}
+.hero .hgrid>div:first-child{display:flex;flex-direction:column;align-items:center}
+.hero .lead{margin-left:auto;margin-right:auto}
+.hero .cta-row{justify-content:center}
+.hero .hvis{width:100%;min-height:390px}
+.statement{text-align:center}
+.statement p{margin-inline:auto;text-align:center}
+.stats{justify-items:center;text-align:center}
+.stat{width:100%;text-align:center}
+section.blk{text-align:center}
+section.blk>.sub{margin-inline:auto}
+.prod{grid-template-columns:1fr;justify-items:center;text-align:center}
+.prod>div{max-width:900px;margin-inline:auto;text-align:center}
+.prod .pic{max-width:560px;margin-inline:auto}
+.prices{max-width:760px;margin-inline:auto;width:100%}
+.prices div{flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:5px}
+.prices div span{text-align:center}
+.tw{margin-inline:auto;text-align:center}
+table th,table td,td:first-child{text-align:center}
+.tiles,.agen{justify-content:center;justify-items:center}
+.tiles .tile,.agen .tile{align-items:center;text-align:center}
+.tiles .tile ul,.agen .tile ul{text-align:center;padding:0}
+.tiles .tile li::before,.agen .tile li::before{content:"• "}
+.people{justify-content:center;justify-items:center}
+.legal{justify-content:center}
+.vwrap{margin-inline:auto}
+.tuts{justify-content:center}
+.vsteps{text-align:center}
+.vsteps ol{list-style-position:inside;margin-left:0}
+.vsteps .row{justify-content:center}
+.edu{margin-inline:auto;text-align:center;justify-items:center}
+.edu>div:last-child{align-items:center}
+.ptl{justify-content:center;text-align:center}
+.final{text-align:center}
+footer{text-align:center}
+@media(max-width:900px){
+ .hero .hgrid{grid-template-columns:1fr}
+ .hero .hvis{min-height:330px}
+ .prod{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+ .hero .hgrid{gap:14px}
+ .hero .hvis{min-height:290px}
+ .cta-row{justify-content:center}
+}
+
 </style>
 </head>
 <body>
