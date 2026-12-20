@@ -357,6 +357,32 @@ section.blk h2,section.blk h3{margin-left:auto;margin-right:auto;text-align:cent
  .hero .hvis .m2{width:min(90px,24vw)}
  .card{flex-basis:84vw;height:68vh}
 }
+
+/* Angka statistik selalu utuh dan kartu langkah memakai ruang lebih ringkas */
+.stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:0 14px}
+.stats .stat{min-width:0;padding:26px 4px}
+.stats .stat b{display:inline-block;width:auto;max-width:none;white-space:nowrap;overflow:visible;overflow-wrap:normal;font-size:clamp(22px,2.4vw,38px);letter-spacing:-.055em}
+.stats .stat span{display:block;font-size:clamp(11px,1.15vw,14px);line-height:1.35}
+.hs{height:240vh}
+.card{flex-basis:min(56vw,340px);height:54vh;max-height:460px;padding:24px}
+.card h3{font-size:clamp(24px,2.8vw,36px)}
+.card .art{margin:18px 0 8px}
+.card .art img{max-width:47%}
+.card .art svg{width:47%!important}
+@media(max-width:900px){
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .stats .stat b{font-size:clamp(22px,4.4vw,32px)}
+ .card{flex-basis:min(68vw,340px);height:56vh}
+}
+@media(max-width:560px){
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 10px}
+ .stats .stat{padding:18px 2px}
+ .stats .stat b{font-size:clamp(20px,5.8vw,27px)}
+ .stats .stat span{font-size:11px}
+ .card{flex-basis:74vw;height:54vh;max-height:430px;padding:20px}
+ .card .art img{max-width:42%}
+ .card .art svg{width:42%!important}
+}
 </style>
 </head>
 <body>
