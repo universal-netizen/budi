@@ -383,6 +383,31 @@ section.blk h2,section.blk h3{margin-left:auto;margin-right:auto;text-align:cent
  .card .art img{max-width:42%}
  .card .art svg{width:42%!important}
 }
+
+/* Perkecil seluruh kotak langkah 40% dari ukuran desktop sebelumnya */
+.card{flex-basis:min(34vw,204px);height:41vh;max-height:276px;padding:18px}
+.card h3{font-size:clamp(20px,2vw,28px)}
+.card .art{margin:12px 0 6px}
+.card .art img{max-width:47%}
+.card .art svg{width:47%!important}
+.card .ico{width:42px;height:42px;font-size:21px}
+.card .num{top:16px;left:20px}
+.card .big{font-size:120px}
+.card .pill{font-size:11px;padding:4px 9px}
+.card p,.card ul{font-size:13px;margin-top:8px}
+.card ul{gap:3px}
+.hs{height:190vh}
+@media(max-width:900px){
+ .card{flex-basis:min(41vw,250px);height:42vh;max-height:300px;padding:16px}
+}
+@media(max-width:560px){
+ .card{flex-basis:58vw;height:40vh;max-height:300px;padding:14px}
+ .card .art img{max-width:42%}
+ .card .art svg{width:42%!important}
+ .card h3{font-size:clamp(18px,5vw,24px)}
+ .card p,.card ul{font-size:12px}
+ .card .big{font-size:96px}
+}
 </style>
 </head>
 <body>
