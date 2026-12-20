@@ -311,6 +311,20 @@ footer{text-align:center}
 .card li{width:100%;text-align:center}
 .card .pill{align-self:center}
 
+
+/* Pastikan judul pas di tengah dan angka statistik tidak terpotong */
+h1{display:block;width:100%;max-width:1050px;margin-inline:auto;text-align:center}
+.stats{width:min(1120px,100%);margin-inline:auto;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:0 24px}
+.stats .stat{min-width:0;width:100%;text-align:center}
+.stats .stat b{display:block;max-width:100%;white-space:normal;overflow-wrap:anywhere;line-height:1.05;font-size:clamp(30px,5.2vw,68px)}
+.stats .stat span{display:block;max-width:100%;overflow-wrap:anywhere}
+@media(max-width:560px){
+ .stats{grid-template-columns:1fr;gap:0}
+ .stats .stat{padding:22px 12px}
+ .stats .stat b{font-size:clamp(34px,10vw,48px)}
+ .hero h1{max-width:100%;font-size:clamp(38px,11vw,58px);line-height:1.04}
+}
+
 </style>
 </head>
 <body>
