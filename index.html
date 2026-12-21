@@ -37,8 +37,8 @@ h2{font-size:clamp(28px,4.2vw,46px)}
 /* header */
 header{position:sticky;top:0;z-index:50;background:rgba(4,40,26,.96);backdrop-filter:blur(10px);border-bottom:2px solid rgba(255,210,74,.45)}
 .nav{display:flex;align-items:center;gap:clamp(12px,1.5vw,22px);min-height:96px;height:auto;padding-top:8px;padding-bottom:8px}
-.nav .brand{display:flex;align-items:center;flex:0 0 auto;min-width:0;line-height:0}
-.nav .brand img{display:block;height:86px;width:auto;max-width:150px;object-fit:contain;flex:0 1 auto}
+.nav .brand{display:flex;align-items:center;gap:12px;flex:0 0 auto;min-width:0;line-height:1}
+.nav .brand img{display:block;height:64px;width:auto;max-width:112px;object-fit:contain;flex:0 0 auto}
 .nav ul{display:flex;gap:22px;list-style:none;margin-left:auto}
 .nav ul a{color:#cfe6d8;font-weight:600;font-size:15px}
 .nav ul a:hover{color:var(--gold)}
@@ -205,8 +205,8 @@ footer .logo{height:112px;width:auto;max-width:150px;object-fit:contain;margin:0
 .tsteps li:before{content:counter(s);flex:0 0 30px;height:30px;border-radius:50%;background:var(--gold);color:var(--g1);font-weight:800;display:grid;place-items:center;font-size:14px}
 @media(max-width:860px){.tpanel{grid-template-columns:1fr;gap:28px}}
 .nav ul a{white-space:nowrap}
-.nav .brand span{display:block;color:#fff;font-size:clamp(18px,2vw,27px);font-weight:800;letter-spacing:-.02em;line-height:1.1;white-space:nowrap}
-@media(min-width:1101px) and (max-width:1450px){.nav{min-height:84px;gap:12px;flex-wrap:nowrap}.nav .brand img{height:72px;max-width:120px}.nav ul{display:flex;flex:1 1 auto;justify-content:flex-end;gap:clamp(8px,1vw,14px);margin-left:auto;flex-wrap:nowrap;min-width:0}.nav ul a{font-size:clamp(11px,.9vw,13px)}.nav .btn{flex:0 0 auto;margin-left:0;padding:8px 12px;font-size:12px}}
+.nav .brand span{display:block;color:#fff;font-size:clamp(17px,1.8vw,24px);font-weight:800;letter-spacing:-.02em;line-height:1.1;white-space:nowrap}
+@media(min-width:1101px) and (max-width:1450px){.nav{min-height:84px;gap:12px;flex-wrap:nowrap}.nav .brand img{height:58px;max-width:96px}.nav ul{display:flex;flex:1 1 auto;justify-content:flex-end;gap:clamp(8px,1vw,14px);margin-left:auto;flex-wrap:nowrap;min-width:0}.nav ul a{font-size:clamp(11px,.9vw,13px)}.nav .btn{flex:0 0 auto;margin-left:0;padding:8px 12px;font-size:12px}}
 @media(max-width:1100px){.nav ul{display:none}.nav .btn{margin-left:auto}}
 @media(max-width:980px){
  .hgrid,.prod,.vmain{grid-template-columns:1fr}
@@ -219,14 +219,14 @@ footer .logo{height:112px;width:auto;max-width:150px;object-fit:contain;margin:0
 @media(max-width:640px){
  .nav{min-height:68px;gap:8px;padding-top:8px;padding-bottom:8px}
  .nav .brand{flex:1 1 auto;min-width:0}
- .nav .brand img{height:58px;max-width:100px}
+ .nav .brand img{height:46px;max-width:76px}
  .nav .btn{flex:0 0 auto;padding:9px 13px;font-size:12px}
  .g3,.g2,.g4,.tiles,.tut,.mini{grid-template-columns:1fr}
  .stats{grid-template-columns:repeat(2,1fr)}
  .stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:2px solid rgba(6,54,30,.18)}
  .step{grid-template-columns:1fr;padding:18px}.step .no{width:58px;height:58px;font-size:28px}
  .sim,.dbl{grid-template-columns:1fr;text-align:center;padding:24px}.sim img,.dbl img{margin:0 auto}
- .nav .brand span{display:block;font-size:clamp(16px,4vw,21px)}
+ .nav .brand span{display:block;font-size:clamp(14px,3.5vw,18px)}
 }
 @media(prefers-reduced-motion:reduce){.float{animation:none}.reveal{transition:none;opacity:1;transform:none}}
 </style>
@@ -235,7 +235,7 @@ footer .logo{height:112px;width:auto;max-width:150px;object-fit:contain;margin:0
 
 <header>
  <div class="wrap nav">
-  <a class="brand" href="#top" aria-label="Perokok Pintar"><img src="logo-perokok-pintar.svg" alt="Logo PEROKOK PINTAR"></a>
+  <a class="brand" href="#top" aria-label="Perokok Pintar"><img src="logo-perokok-pintar.svg" alt="Logo PEROKOK PINTAR"><span>PEROKOK PINTAR</span></a>
   <ul>
    <li><a href="#tentang">Tentang</a></li><li><a href="#produk">Produk</a></li><li><a href="#langkah">4 Langkah</a></li>
    <li><a href="#bonus">Bonus</a></li><li><a href="#karir">Karir</a></li><li><a href="#video">Video</a></li><li><a href="#tutorial">Tutorial</a></li><li><a href="#agen">Akun Agen</a></li><li><a href="#komunitas">Komunitas</a></li><li><a href="#edukasi">Hubungi</a></li>
